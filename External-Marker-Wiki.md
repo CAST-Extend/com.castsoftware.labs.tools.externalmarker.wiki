@@ -24,3 +24,7 @@ Please see: [Extension Download and Installation](https://doc.castsoftware.com/d
 
 # What results can you expect?
 All the objects belonging to the set of types described above that have no internal root ancestor will be marked as external. This can result in a reduction of false violations on those objects.
+
+# Release Notes
+In ersion 1.0.0, only CSS2 and CSS3 are supported.
+The default metamodel types are Java Instantiated Class, Java Instantiated Interface, Java Instantiated Method, Java Instantiated Constructor
